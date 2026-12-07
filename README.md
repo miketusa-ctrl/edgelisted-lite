@@ -5,7 +5,7 @@ EdgeListed Lite is a free, MIT-licensed Cloudflare Worker. It serves **one tool*
 - `POST /mcp`: a remote MCP server over Streamable HTTP. It speaks the stateless 2026-07-28 revision and falls back to `initialize` for 2025-11-25, 2025-06-18 and 2025-03-26 clients.
 - `GET /openapi.json`: an OpenAPI 3.1 document, with `POST /v1/tools/slugify` as the matching JSON endpoint.
 
-It also serves a landing page, `/privacy`, `/terms`, `/llms.txt` and `/health`. There are no runtime dependencies and no bindings.
+It also serves a landing page, `/privacy`, `/terms`, `/llms.txt` and `/health`. There are no runtime dependencies and no bindings. MCP spec 2026-07-28 stateless-ready, no Durable Objects.
 
 ```bash
 npm install
@@ -33,7 +33,7 @@ To add a tool, add an entry to `TOOLS` in `src/tools.ts`. It then appears in MCP
 | Glama and MCP Registry verification files, `server.json` template | – | ✓ |
 | Listing Playbook (official MCP Registry, Glama, mcp.so and more) | – | ✓ |
 
-The paid kit (Solo $39, Team/Agency $89, one-time purchase, USD; 14-day no-questions refund) is at [EdgeListed Kit](https://miketusa.gumroad.com/l/uyeuhd). For questions, email digitalpromohub.support@gmail.com.
+The paid kit (Solo $39 estimate, Team/Agency $89 estimate, one-time purchase, USD; 14-day no-questions refund) is at [EdgeListed Kit](https://miketusa.gumroad.com/l/uyeuhd). Lite users: 20% off EdgeListed Kit Solo with code [LITE20](https://miketusa.gumroad.com/l/uyeuhd/LITE20) (about $31.20, estimate). For questions, email digitalpromohub.support@gmail.com.
 
 This project works with MCP clients that support remote Streamable HTTP servers. EdgeListed Lite is part of the EdgeListed Kit family. EdgeListed Kit is unofficial and not affiliated with or endorsed by Cloudflare, Anthropic, OpenAI, Anysphere, the Model Context Protocol project, Glama, Smithery, or any other directory named here.
 
